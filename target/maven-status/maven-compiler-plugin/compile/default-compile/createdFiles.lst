@@ -1,0 +1,5 @@
+bookstats\Main.class
+bookstats\StatisticsService.class
+bookstats\StatItem.class
+bookstats\StatisticsWrapper.class
+bookstats\FileParserTask.class
